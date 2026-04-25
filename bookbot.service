@@ -1,0 +1,17 @@
+[Unit]
+Description=Raqamli Kitoblar Telegram Bot
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/Bot
+ExecStart=/home/ubuntu/Bot/venv/bin/python3 bot.py
+Restart=always
+RestartSec=5
+StandardOutput=append:/home/ubuntu/Bot/logs/bot_stdout.log
+StandardError=append:/home/ubuntu/Bot/logs/bot_stderr.log
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

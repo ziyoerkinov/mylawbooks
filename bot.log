@@ -1,0 +1,76 @@
+2026-04-24 16:07:24,912 - __main__ - CRITICAL - Bot xatolik bilan to'xtadi: Token is invalid!
+Traceback (most recent call last):
+  File "D:\Apps\coding\Bot\bot.py", line 73, in <module>
+    asyncio.run(main())
+  File "C:\Users\Пользователь\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\Пользователь\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Пользователь\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 686, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "D:\Apps\coding\Bot\bot.py", line 47, in main
+    bot = Bot(
+          ^^^^
+  File "D:\Apps\coding\Bot\venv\Lib\site-packages\aiogram\client\bot.py", line 283, in __init__
+    validate_token(token)
+  File "D:\Apps\coding\Bot\venv\Lib\site-packages\aiogram\utils\token.py", line 27, in validate_token
+    raise TokenValidationError(msg)
+aiogram.utils.token.TokenValidationError: Token is invalid!
+2026-04-24 16:09:12,598 - __main__ - INFO - Polling boshlanmoqda...
+2026-04-24 16:09:12,598 - __main__ - INFO - Bot ishga tushmoqda...
+2026-04-24 16:09:12,615 - __main__ - CRITICAL - Bot xatolik bilan to'xtadi: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "D:\Apps\coding\Bot\bot.py", line 73, in <module>
+    asyncio.run(main())
+  File "C:\Users\Пользователь\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\Пользователь\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Пользователь\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 686, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "D:\Apps\coding\Bot\bot.py", line 66, in main
+    await dp.start_polling(bot, allowed_updates=dp.resolve_used_update_types())
+  File "D:\Apps\coding\Bot\venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 595, in start_polling
+    await self.emit_startup(bot=bots[-1], **workflow_data)
+  File "D:\Apps\coding\Bot\venv\Lib\site-packages\aiogram\dispatcher\router.py", line 281, in emit_startup
+    await self.startup.trigger(*args, **kwargs)
+  File "D:\Apps\coding\Bot\venv\Lib\site-packages\aiogram\dispatcher\event\event.py", line 43, in trigger
+    await handler.call(*args, **kwargs)
+  File "D:\Apps\coding\Bot\venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "D:\Apps\coding\Bot\bot.py", line 34, in on_startup
+    await init_db()
+  File "D:\Apps\coding\Bot\database.py", line 38, in init_db
+    print("✅ Ma'lumotlar bazasi tayyor.")
+  File "C:\Users\Пользователь\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1251.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+2026-04-24 16:12:15,715 - __main__ - INFO - Polling boshlanmoqda...
+2026-04-24 16:12:15,720 - __main__ - INFO - Bot ishga tushmoqda...
+2026-04-24 16:12:18,182 - __main__ - INFO - Bot @mylawbooksbot muvaffaqiyatli ishga tushdi!
+2026-04-24 16:12:18,182 - aiogram.dispatcher - INFO - Start polling
+2026-04-24 16:12:18,285 - aiogram.dispatcher - INFO - Run polling for bot @mylawbooksbot id=8662347247 - 'Law Books'
+2026-04-24 16:13:26,085 - aiogram.event - INFO - Update id=756194334 is handled. Duration 483 ms by bot id=8662347247
+2026-04-24 16:56:47,027 - __main__ - INFO - Polling boshlanmoqda...
+2026-04-24 16:56:47,031 - __main__ - INFO - Bot ishga tushmoqda...
+2026-04-24 16:56:47,350 - __main__ - INFO - Bot @mylawbooksbot muvaffaqiyatli ishga tushdi!
+2026-04-24 16:56:47,352 - aiogram.dispatcher - INFO - Start polling
+2026-04-24 16:56:47,453 - aiogram.dispatcher - INFO - Run polling for bot @mylawbooksbot id=8662347247 - 'Law Books'
+2026-04-24 16:58:45,985 - aiogram.event - INFO - Update id=756194335 is handled. Duration 1469 ms by bot id=8662347247
+2026-04-24 17:00:26,155 - aiogram.event - INFO - Update id=756194336 is handled. Duration 250 ms by bot id=8662347247
+2026-04-24 17:00:39,448 - aiogram.event - INFO - Update id=756194337 is handled. Duration 530 ms by bot id=8662347247
+2026-04-24 17:00:47,562 - aiogram.event - INFO - Update id=756194338 is handled. Duration 750 ms by bot id=8662347247
+2026-04-24 17:01:08,308 - aiogram.event - INFO - Update id=756194339 is handled. Duration 265 ms by bot id=8662347247
+2026-04-24 17:01:15,043 - aiogram.event - INFO - Update id=756194340 is handled. Duration 625 ms by bot id=8662347247
+2026-04-24 17:01:20,798 - aiogram.event - INFO - Update id=756194341 is handled. Duration 515 ms by bot id=8662347247
+2026-04-24 17:01:33,242 - handlers.admin - WARNING - Kitob fayli topilmadi: book_id=1
+2026-04-24 17:01:33,804 - aiogram.event - INFO - Update id=756194342 is handled. Duration 812 ms by bot id=8662347247
+2026-04-24 17:10:14,204 - aiogram.event - INFO - Update id=756194343 is handled. Duration 358 ms by bot id=8662347247
